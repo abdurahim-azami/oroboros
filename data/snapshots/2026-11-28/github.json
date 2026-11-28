@@ -1,6 +1,6 @@
 {
  "source": "github",
- "fetched_at": "2026-11-28T01:42:57Z",
+ "fetched_at": "2026-11-28T23:55:00Z",
  "row_count": 1248,
  "label": "GitHub REST API",
  "url": "https://docs.github.com/en/rest/metrics/statistics",
@@ -195,11 +195,11 @@
      },
      {
       "week": "2026-10-18",
-      "commits": 64
+      "commits": 66
      },
      {
       "week": "2026-10-25",
-      "commits": 63
+      "commits": 66
      },
      {
       "week": "2026-11-01",
@@ -215,7 +215,7 @@
      },
      {
       "week": "2026-11-22",
-      "commits": 70
+      "commits": 71
      }
     ],
     "Unstructured-IO/unstructured": [
@@ -1273,7 +1273,7 @@
      },
      {
       "week": "2026-11-22",
-      "commits": 82
+      "commits": 86
      }
     ]
    }
@@ -2541,13 +2541,223 @@
      },
      {
       "week": "2026-11-22",
-      "commits": 33
+      "commits": 35
      }
     ]
    }
   },
   "vision": {
    "repos": {
+    "ultralytics/ultralytics": [
+     {
+      "week": "2025-11-30",
+      "commits": 12
+     },
+     {
+      "week": "2025-12-07",
+      "commits": 18
+     },
+     {
+      "week": "2025-12-14",
+      "commits": 34
+     },
+     {
+      "week": "2025-12-21",
+      "commits": 18
+     },
+     {
+      "week": "2025-12-28",
+      "commits": 26
+     },
+     {
+      "week": "2026-01-04",
+      "commits": 28
+     },
+     {
+      "week": "2026-01-11",
+      "commits": 45
+     },
+     {
+      "week": "2026-01-18",
+      "commits": 32
+     },
+     {
+      "week": "2026-01-25",
+      "commits": 22
+     },
+     {
+      "week": "2026-02-01",
+      "commits": 21
+     },
+     {
+      "week": "2026-02-08",
+      "commits": 24
+     },
+     {
+      "week": "2026-02-15",
+      "commits": 13
+     },
+     {
+      "week": "2026-02-22",
+      "commits": 29
+     },
+     {
+      "week": "2026-03-01",
+      "commits": 22
+     },
+     {
+      "week": "2026-03-08",
+      "commits": 36
+     },
+     {
+      "week": "2026-03-15",
+      "commits": 26
+     },
+     {
+      "week": "2026-03-22",
+      "commits": 37
+     },
+     {
+      "week": "2026-03-29",
+      "commits": 36
+     },
+     {
+      "week": "2026-04-05",
+      "commits": 38
+     },
+     {
+      "week": "2026-04-12",
+      "commits": 29
+     },
+     {
+      "week": "2026-04-19",
+      "commits": 35
+     },
+     {
+      "week": "2026-04-26",
+      "commits": 24
+     },
+     {
+      "week": "2026-05-03",
+      "commits": 13
+     },
+     {
+      "week": "2026-05-10",
+      "commits": 36
+     },
+     {
+      "week": "2026-05-17",
+      "commits": 29
+     },
+     {
+      "week": "2026-05-24",
+      "commits": 26
+     },
+     {
+      "week": "2026-05-31",
+      "commits": 23
+     },
+     {
+      "week": "2026-06-07",
+      "commits": 64
+     },
+     {
+      "week": "2026-06-14",
+      "commits": 32
+     },
+     {
+      "week": "2026-06-21",
+      "commits": 67
+     },
+     {
+      "week": "2026-06-28",
+      "commits": 66
+     },
+     {
+      "week": "2026-07-05",
+      "commits": 65
+     },
+     {
+      "week": "2026-07-12",
+      "commits": 132
+     },
+     {
+      "week": "2026-07-19",
+      "commits": 109
+     },
+     {
+      "week": "2026-07-26",
+      "commits": 115
+     },
+     {
+      "week": "2026-08-02",
+      "commits": 34
+     },
+     {
+      "week": "2026-08-09",
+      "commits": 81
+     },
+     {
+      "week": "2026-08-16",
+      "commits": 47
+     },
+     {
+      "week": "2026-08-23",
+      "commits": 91
+     },
+     {
+      "week": "2026-08-30",
+      "commits": 54
+     },
+     {
+      "week": "2026-09-06",
+      "commits": 61
+     },
+     {
+      "week": "2026-09-13",
+      "commits": 45
+     },
+     {
+      "week": "2026-09-20",
+      "commits": 99
+     },
+     {
+      "week": "2026-09-27",
+      "commits": 106
+     },
+     {
+      "week": "2026-10-04",
+      "commits": 64
+     },
+     {
+      "week": "2026-10-11",
+      "commits": 92
+     },
+     {
+      "week": "2026-10-18",
+      "commits": 82
+     },
+     {
+      "week": "2026-10-25",
+      "commits": 80
+     },
+     {
+      "week": "2026-11-01",
+      "commits": 86
+     },
+     {
+      "week": "2026-11-08",
+      "commits": 89
+     },
+     {
+      "week": "2026-11-15",
+      "commits": 90
+     },
+     {
+      "week": "2026-11-22",
+      "commits": 78
+     }
+    ],
     "facebookresearch/sam2": [
      {
       "week": "2025-11-30",
@@ -2756,216 +2966,6 @@
      {
       "week": "2026-11-22",
       "commits": 0
-     }
-    ],
-    "roboflow/supervision": [
-     {
-      "week": "2025-11-30",
-      "commits": 0
-     },
-     {
-      "week": "2025-12-07",
-      "commits": 0
-     },
-     {
-      "week": "2025-12-14",
-      "commits": 0
-     },
-     {
-      "week": "2025-12-21",
-      "commits": 0
-     },
-     {
-      "week": "2025-12-28",
-      "commits": 0
-     },
-     {
-      "week": "2026-01-04",
-      "commits": 9
-     },
-     {
-      "week": "2026-01-11",
-      "commits": 27
-     },
-     {
-      "week": "2026-01-18",
-      "commits": 8
-     },
-     {
-      "week": "2026-01-25",
-      "commits": 28
-     },
-     {
-      "week": "2026-02-01",
-      "commits": 72
-     },
-     {
-      "week": "2026-02-08",
-      "commits": 17
-     },
-     {
-      "week": "2026-02-15",
-      "commits": 9
-     },
-     {
-      "week": "2026-02-22",
-      "commits": 3
-     },
-     {
-      "week": "2026-03-01",
-      "commits": 2
-     },
-     {
-      "week": "2026-03-08",
-      "commits": 16
-     },
-     {
-      "week": "2026-03-15",
-      "commits": 2
-     },
-     {
-      "week": "2026-03-22",
-      "commits": 2
-     },
-     {
-      "week": "2026-03-29",
-      "commits": 12
-     },
-     {
-      "week": "2026-04-05",
-      "commits": 1
-     },
-     {
-      "week": "2026-04-12",
-      "commits": 24
-     },
-     {
-      "week": "2026-04-19",
-      "commits": 13
-     },
-     {
-      "week": "2026-04-26",
-      "commits": 7
-     },
-     {
-      "week": "2026-05-03",
-      "commits": 0
-     },
-     {
-      "week": "2026-05-10",
-      "commits": 4
-     },
-     {
-      "week": "2026-05-17",
-      "commits": 14
-     },
-     {
-      "week": "2026-05-24",
-      "commits": 6
-     },
-     {
-      "week": "2026-05-31",
-      "commits": 6
-     },
-     {
-      "week": "2026-06-07",
-      "commits": 15
-     },
-     {
-      "week": "2026-06-14",
-      "commits": 28
-     },
-     {
-      "week": "2026-06-21",
-      "commits": 20
-     },
-     {
-      "week": "2026-06-28",
-      "commits": 32
-     },
-     {
-      "week": "2026-07-05",
-      "commits": 21
-     },
-     {
-      "week": "2026-07-12",
-      "commits": 17
-     },
-     {
-      "week": "2026-07-19",
-      "commits": 12
-     },
-     {
-      "week": "2026-07-26",
-      "commits": 9
-     },
-     {
-      "week": "2026-08-02",
-      "commits": 14
-     },
-     {
-      "week": "2026-08-09",
-      "commits": 7
-     },
-     {
-      "week": "2026-08-16",
-      "commits": 10
-     },
-     {
-      "week": "2026-08-23",
-      "commits": 11
-     },
-     {
-      "week": "2026-08-30",
-      "commits": 20
-     },
-     {
-      "week": "2026-09-06",
-      "commits": 23
-     },
-     {
-      "week": "2026-09-13",
-      "commits": 43
-     },
-     {
-      "week": "2026-09-20",
-      "commits": 21
-     },
-     {
-      "week": "2026-09-27",
-      "commits": 19
-     },
-     {
-      "week": "2026-10-04",
-      "commits": 40
-     },
-     {
-      "week": "2026-10-11",
-      "commits": 37
-     },
-     {
-      "week": "2026-10-18",
-      "commits": 34
-     },
-     {
-      "week": "2026-10-25",
-      "commits": 43
-     },
-     {
-      "week": "2026-11-01",
-      "commits": 38
-     },
-     {
-      "week": "2026-11-08",
-      "commits": 61
-     },
-     {
-      "week": "2026-11-15",
-      "commits": 29
-     },
-     {
-      "week": "2026-11-22",
-      "commits": 106
      }
     ]
    }
@@ -3389,7 +3389,7 @@
      },
      {
       "week": "2026-11-22",
-      "commits": 0
+      "commits": 6
      }
     ]
    }
@@ -5081,7 +5081,7 @@
      },
      {
       "week": "2026-11-22",
-      "commits": 120
+      "commits": 124
      }
     ]
    }
