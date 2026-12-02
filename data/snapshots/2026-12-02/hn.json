@@ -1,0 +1,1506 @@
+{
+ "source": "hn",
+ "fetched_at": "2026-12-02T15:16:56Z",
+ "row_count": 210,
+ "label": "HN Algolia API (Who is hiring)",
+ "url": "https://hn.algolia.com/api",
+ "unit": "share of hiring-thread comments mentioning the area",
+ "data": {
+  "threads": [
+   {
+    "id": 43547611,
+    "title": "Ask HN: Who is hiring? (April 2025)",
+    "date": "2025-04-01",
+    "comments": 490
+   },
+   {
+    "id": 43858554,
+    "title": "Ask HN: Who is hiring? (May 2025)",
+    "date": "2025-05-01",
+    "comments": 432
+   },
+   {
+    "id": 44159528,
+    "title": "Ask HN: Who is hiring? (June 2025)",
+    "date": "2025-06-02",
+    "comments": 523
+   },
+   {
+    "id": 44434576,
+    "title": "Ask HN: Who is hiring? (July 2025)",
+    "date": "2025-07-01",
+    "comments": 450
+   },
+   {
+    "id": 44757794,
+    "title": "Ask HN: Who is hiring? (August 2025)",
+    "date": "2025-08-01",
+    "comments": 445
+   },
+   {
+    "id": 45093192,
+    "title": "Ask HN: Who is hiring? (September 2025)",
+    "date": "2025-09-01",
+    "comments": 443
+   },
+   {
+    "id": 45438503,
+    "title": "Ask HN: Who is hiring? (October 2025)",
+    "date": "2025-10-01",
+    "comments": 464
+   },
+   {
+    "id": 45800465,
+    "title": "Ask HN: Who is hiring? (November 2025)",
+    "date": "2025-11-03",
+    "comments": 578
+   },
+   {
+    "id": 46108941,
+    "title": "Ask HN: Who is hiring? (December 2025)",
+    "date": "2025-12-01",
+    "comments": 545
+   },
+   {
+    "id": 46466074,
+    "title": "Ask HN: Who is hiring? (January 2026)",
+    "date": "2026-01-02",
+    "comments": 400
+   },
+   {
+    "id": 46857488,
+    "title": "Ask HN: Who is hiring? (February 2026)",
+    "date": "2026-02-02",
+    "comments": 592
+   },
+   {
+    "id": 47219668,
+    "title": "Ask HN: Who is hiring? (March 2026)",
+    "date": "2026-03-02",
+    "comments": 460
+   },
+   {
+    "id": 47601859,
+    "title": "Ask HN: Who is hiring? (April 2026)",
+    "date": "2026-04-01",
+    "comments": 455
+   },
+   {
+    "id": 47975571,
+    "title": "Ask HN: Who is hiring? (May 2026)",
+    "date": "2026-05-01",
+    "comments": 541
+   },
+   {
+    "id": 48357725,
+    "title": "Ask HN: Who is hiring? (June 2026)",
+    "date": "2026-06-01",
+    "comments": 488
+   },
+   {
+    "id": 48747976,
+    "title": "Ask HN: Who is hiring? (July 2026)",
+    "date": "2026-07-01",
+    "comments": 415
+   },
+   {
+    "id": 49156683,
+    "title": "Ask HN: Who is hiring? (August 2026)",
+    "date": "2026-08-03",
+    "comments": 365
+   },
+   {
+    "id": 49522897,
+    "title": "Ask HN: Who is hiring? (September 2026)",
+    "date": "2026-09-01",
+    "comments": 386
+   },
+   {
+    "id": 49922569,
+    "title": "Ask HN: Who is hiring? (October 2026)",
+    "date": "2026-10-01",
+    "comments": 379
+   },
+   {
+    "id": 50338728,
+    "title": "Ask HN: Who is hiring? (November 2026)",
+    "date": "2026-11-02",
+    "comments": 375
+   },
+   {
+    "id": 50716606,
+    "title": "Ask HN: Who is hiring? (December 2026)",
+    "date": "2026-12-01",
+    "comments": 144
+   }
+  ],
+  "areas": {
+   "doc": {
+    "keywords": [
+     "OCR",
+     "document AI",
+     "document processing",
+     "intelligent document",
+     "invoice"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 0,
+      "comments": 490,
+      "value": 0.0
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 0,
+      "comments": 432,
+      "value": 0.0
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 1,
+      "comments": 523,
+      "value": 0.00191
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 1,
+      "comments": 450,
+      "value": 0.00222
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 0,
+      "comments": 445,
+      "value": 0.0
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 0,
+      "comments": 443,
+      "value": 0.0
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 4,
+      "comments": 464,
+      "value": 0.00862
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 2,
+      "comments": 578,
+      "value": 0.00346
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 5,
+      "comments": 545,
+      "value": 0.00917
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 5,
+      "comments": 400,
+      "value": 0.0125
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 6,
+      "comments": 592,
+      "value": 0.01014
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 4,
+      "comments": 460,
+      "value": 0.0087
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 0,
+      "comments": 455,
+      "value": 0.0
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 1,
+      "comments": 541,
+      "value": 0.00185
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 5,
+      "comments": 488,
+      "value": 0.01025
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 7,
+      "comments": 415,
+      "value": 0.01687
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 3,
+      "comments": 365,
+      "value": 0.00822
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 4,
+      "comments": 386,
+      "value": 0.01036
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 3,
+      "comments": 379,
+      "value": 0.00792
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 0,
+      "comments": 375,
+      "value": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 0,
+      "comments": 144,
+      "value": 0.0
+     }
+    ]
+   },
+   "writing": {
+    "keywords": [
+     "LLM",
+     "GPT",
+     "copywriting",
+     "content generation",
+     "summariz"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 23,
+      "comments": 490,
+      "value": 0.04694
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 16,
+      "comments": 432,
+      "value": 0.03704
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 25,
+      "comments": 523,
+      "value": 0.0478
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 38,
+      "comments": 450,
+      "value": 0.08444
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 26,
+      "comments": 445,
+      "value": 0.05843
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 25,
+      "comments": 443,
+      "value": 0.05643
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 27,
+      "comments": 464,
+      "value": 0.05819
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 30,
+      "comments": 578,
+      "value": 0.0519
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 27,
+      "comments": 545,
+      "value": 0.04954
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 27,
+      "comments": 400,
+      "value": 0.0675
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 30,
+      "comments": 592,
+      "value": 0.05068
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 29,
+      "comments": 460,
+      "value": 0.06304
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 33,
+      "comments": 455,
+      "value": 0.07253
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 30,
+      "comments": 541,
+      "value": 0.05545
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 38,
+      "comments": 488,
+      "value": 0.07787
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 24,
+      "comments": 415,
+      "value": 0.05783
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 24,
+      "comments": 365,
+      "value": 0.06575
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 28,
+      "comments": 386,
+      "value": 0.07254
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 20,
+      "comments": 379,
+      "value": 0.05277
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 18,
+      "comments": 375,
+      "value": 0.048
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 17,
+      "comments": 144,
+      "value": 0.11806
+     }
+    ]
+   },
+   "code": {
+    "keywords": [
+     "Copilot",
+     "Cursor",
+     "AI coding",
+     "code generation",
+     "coding agent"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 8,
+      "comments": 490,
+      "value": 0.01633
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 11,
+      "comments": 432,
+      "value": 0.02546
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 11,
+      "comments": 523,
+      "value": 0.02103
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 19,
+      "comments": 450,
+      "value": 0.04222
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 13,
+      "comments": 445,
+      "value": 0.02921
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 14,
+      "comments": 443,
+      "value": 0.0316
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 13,
+      "comments": 464,
+      "value": 0.02802
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 18,
+      "comments": 578,
+      "value": 0.03114
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 12,
+      "comments": 545,
+      "value": 0.02202
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 8,
+      "comments": 400,
+      "value": 0.02
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 30,
+      "comments": 592,
+      "value": 0.05068
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 21,
+      "comments": 460,
+      "value": 0.04565
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 19,
+      "comments": 455,
+      "value": 0.04176
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 15,
+      "comments": 541,
+      "value": 0.02773
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 18,
+      "comments": 488,
+      "value": 0.03689
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 22,
+      "comments": 415,
+      "value": 0.05301
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 10,
+      "comments": 365,
+      "value": 0.0274
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 12,
+      "comments": 386,
+      "value": 0.03109
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 17,
+      "comments": 379,
+      "value": 0.04485
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 11,
+      "comments": 375,
+      "value": 0.02933
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 4,
+      "comments": 144,
+      "value": 0.02778
+     }
+    ]
+   },
+   "agents": {
+    "keywords": [
+     "agentic",
+     "AI agent",
+     "LangChain",
+     "workflow automation",
+     "RPA"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 16,
+      "comments": 490,
+      "value": 0.03265
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 12,
+      "comments": 432,
+      "value": 0.02778
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 18,
+      "comments": 523,
+      "value": 0.03442
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 25,
+      "comments": 450,
+      "value": 0.05556
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 36,
+      "comments": 445,
+      "value": 0.0809
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 21,
+      "comments": 443,
+      "value": 0.0474
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 29,
+      "comments": 464,
+      "value": 0.0625
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 46,
+      "comments": 578,
+      "value": 0.07958
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 30,
+      "comments": 545,
+      "value": 0.05505
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 34,
+      "comments": 400,
+      "value": 0.085
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 44,
+      "comments": 592,
+      "value": 0.07432
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 42,
+      "comments": 460,
+      "value": 0.0913
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 45,
+      "comments": 455,
+      "value": 0.0989
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 36,
+      "comments": 541,
+      "value": 0.06654
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 49,
+      "comments": 488,
+      "value": 0.10041
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 33,
+      "comments": 415,
+      "value": 0.07952
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 32,
+      "comments": 365,
+      "value": 0.08767
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 37,
+      "comments": 386,
+      "value": 0.09585
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 32,
+      "comments": 379,
+      "value": 0.08443
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 27,
+      "comments": 375,
+      "value": 0.072
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 18,
+      "comments": 144,
+      "value": 0.125
+     }
+    ]
+   },
+   "speech": {
+    "keywords": [
+     "speech",
+     "voice AI",
+     "ASR",
+     "text-to-speech",
+     "call center"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 6,
+      "comments": 490,
+      "value": 0.01224
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 4,
+      "comments": 432,
+      "value": 0.00926
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 9,
+      "comments": 523,
+      "value": 0.01721
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 1,
+      "comments": 450,
+      "value": 0.00222
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 6,
+      "comments": 445,
+      "value": 0.01348
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 4,
+      "comments": 443,
+      "value": 0.00903
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 10,
+      "comments": 464,
+      "value": 0.02155
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 9,
+      "comments": 578,
+      "value": 0.01557
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 4,
+      "comments": 545,
+      "value": 0.00734
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 5,
+      "comments": 400,
+      "value": 0.0125
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 7,
+      "comments": 592,
+      "value": 0.01182
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 3,
+      "comments": 460,
+      "value": 0.00652
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 2,
+      "comments": 455,
+      "value": 0.0044
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 0,
+      "comments": 541,
+      "value": 0.0
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 3,
+      "comments": 488,
+      "value": 0.00615
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 4,
+      "comments": 415,
+      "value": 0.00964
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 6,
+      "comments": 365,
+      "value": 0.01644
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 10,
+      "comments": 386,
+      "value": 0.02591
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 4,
+      "comments": 379,
+      "value": 0.01055
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 6,
+      "comments": 375,
+      "value": 0.016
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 0,
+      "comments": 144,
+      "value": 0.0
+     }
+    ]
+   },
+   "vision": {
+    "keywords": [
+     "computer vision",
+     "image recognition",
+     "vision model",
+     "object detection"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 4,
+      "comments": 490,
+      "value": 0.00816
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 6,
+      "comments": 432,
+      "value": 0.01389
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 8,
+      "comments": 523,
+      "value": 0.0153
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 11,
+      "comments": 450,
+      "value": 0.02444
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 6,
+      "comments": 445,
+      "value": 0.01348
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 7,
+      "comments": 443,
+      "value": 0.0158
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 7,
+      "comments": 464,
+      "value": 0.01509
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 10,
+      "comments": 578,
+      "value": 0.0173
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 9,
+      "comments": 545,
+      "value": 0.01651
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 7,
+      "comments": 400,
+      "value": 0.0175
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 9,
+      "comments": 592,
+      "value": 0.0152
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 8,
+      "comments": 460,
+      "value": 0.01739
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 5,
+      "comments": 455,
+      "value": 0.01099
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 8,
+      "comments": 541,
+      "value": 0.01479
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 10,
+      "comments": 488,
+      "value": 0.02049
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 7,
+      "comments": 415,
+      "value": 0.01687
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 3,
+      "comments": 365,
+      "value": 0.00822
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 6,
+      "comments": 386,
+      "value": 0.01554
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 8,
+      "comments": 379,
+      "value": 0.02111
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 4,
+      "comments": 375,
+      "value": 0.01067
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 2,
+      "comments": 144,
+      "value": 0.01389
+     }
+    ]
+   },
+   "translation": {
+    "keywords": [
+     "translation",
+     "localization",
+     "multilingual"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 0,
+      "comments": 490,
+      "value": 0.0
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 1,
+      "comments": 432,
+      "value": 0.00231
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 0,
+      "comments": 523,
+      "value": 0.0
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 1,
+      "comments": 450,
+      "value": 0.00222
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 4,
+      "comments": 445,
+      "value": 0.00899
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 0,
+      "comments": 443,
+      "value": 0.0
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 1,
+      "comments": 464,
+      "value": 0.00216
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 3,
+      "comments": 578,
+      "value": 0.00519
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 0,
+      "comments": 545,
+      "value": 0.0
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 0,
+      "comments": 400,
+      "value": 0.0
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 1,
+      "comments": 592,
+      "value": 0.00169
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 1,
+      "comments": 460,
+      "value": 0.00217
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 3,
+      "comments": 455,
+      "value": 0.00659
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 1,
+      "comments": 541,
+      "value": 0.00185
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 0,
+      "comments": 488,
+      "value": 0.0
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 0,
+      "comments": 415,
+      "value": 0.0
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 0,
+      "comments": 365,
+      "value": 0.0
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 1,
+      "comments": 386,
+      "value": 0.00259
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 0,
+      "comments": 379,
+      "value": 0.0
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 1,
+      "comments": 375,
+      "value": 0.00267
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 2,
+      "comments": 144,
+      "value": 0.01389
+     }
+    ]
+   },
+   "data": {
+    "keywords": [
+     "data analysis",
+     "forecasting",
+     "analytics",
+     "fraud detection",
+     "pandas"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 17,
+      "comments": 490,
+      "value": 0.03469
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 18,
+      "comments": 432,
+      "value": 0.04167
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 21,
+      "comments": 523,
+      "value": 0.04015
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 21,
+      "comments": 450,
+      "value": 0.04667
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 23,
+      "comments": 445,
+      "value": 0.05169
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 23,
+      "comments": 443,
+      "value": 0.05192
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 30,
+      "comments": 464,
+      "value": 0.06466
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 20,
+      "comments": 578,
+      "value": 0.0346
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 24,
+      "comments": 545,
+      "value": 0.04404
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 21,
+      "comments": 400,
+      "value": 0.0525
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 30,
+      "comments": 592,
+      "value": 0.05068
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 21,
+      "comments": 460,
+      "value": 0.04565
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 28,
+      "comments": 455,
+      "value": 0.06154
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 30,
+      "comments": 541,
+      "value": 0.05545
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 27,
+      "comments": 488,
+      "value": 0.05533
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 14,
+      "comments": 415,
+      "value": 0.03373
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 14,
+      "comments": 365,
+      "value": 0.03836
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 18,
+      "comments": 386,
+      "value": 0.04663
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 20,
+      "comments": 379,
+      "value": 0.05277
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 20,
+      "comments": 375,
+      "value": 0.05333
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 7,
+      "comments": 144,
+      "value": 0.04861
+     }
+    ]
+   },
+   "research": {
+    "keywords": [
+     "RAG",
+     "retrieval",
+     "semantic search",
+     "reasoning model",
+     "vector database"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 5,
+      "comments": 490,
+      "value": 0.0102
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 9,
+      "comments": 432,
+      "value": 0.02083
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 9,
+      "comments": 523,
+      "value": 0.01721
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 14,
+      "comments": 450,
+      "value": 0.03111
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 15,
+      "comments": 445,
+      "value": 0.03371
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 10,
+      "comments": 443,
+      "value": 0.02257
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 8,
+      "comments": 464,
+      "value": 0.01724
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 8,
+      "comments": 578,
+      "value": 0.01384
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 12,
+      "comments": 545,
+      "value": 0.02202
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 13,
+      "comments": 400,
+      "value": 0.0325
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 16,
+      "comments": 592,
+      "value": 0.02703
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 18,
+      "comments": 460,
+      "value": 0.03913
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 15,
+      "comments": 455,
+      "value": 0.03297
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 12,
+      "comments": 541,
+      "value": 0.02218
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 16,
+      "comments": 488,
+      "value": 0.03279
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 17,
+      "comments": 415,
+      "value": 0.04096
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 6,
+      "comments": 365,
+      "value": 0.01644
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 9,
+      "comments": 386,
+      "value": 0.02332
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 13,
+      "comments": 379,
+      "value": 0.0343
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 5,
+      "comments": 375,
+      "value": 0.01333
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 12,
+      "comments": 144,
+      "value": 0.08333
+     }
+    ]
+   },
+   "robotics": {
+    "keywords": [
+     "robotics",
+     "robot",
+     "autonomous vehicle",
+     "humanoid"
+    ],
+    "series": [
+     {
+      "date": "2025-04-01",
+      "mentions": 9,
+      "comments": 490,
+      "value": 0.01837
+     },
+     {
+      "date": "2025-05-01",
+      "mentions": 7,
+      "comments": 432,
+      "value": 0.0162
+     },
+     {
+      "date": "2025-06-02",
+      "mentions": 9,
+      "comments": 523,
+      "value": 0.01721
+     },
+     {
+      "date": "2025-07-01",
+      "mentions": 8,
+      "comments": 450,
+      "value": 0.01778
+     },
+     {
+      "date": "2025-08-01",
+      "mentions": 7,
+      "comments": 445,
+      "value": 0.01573
+     },
+     {
+      "date": "2025-09-01",
+      "mentions": 7,
+      "comments": 443,
+      "value": 0.0158
+     },
+     {
+      "date": "2025-10-01",
+      "mentions": 7,
+      "comments": 464,
+      "value": 0.01509
+     },
+     {
+      "date": "2025-11-03",
+      "mentions": 12,
+      "comments": 578,
+      "value": 0.02076
+     },
+     {
+      "date": "2025-12-01",
+      "mentions": 12,
+      "comments": 545,
+      "value": 0.02202
+     },
+     {
+      "date": "2026-01-02",
+      "mentions": 14,
+      "comments": 400,
+      "value": 0.035
+     },
+     {
+      "date": "2026-02-02",
+      "mentions": 15,
+      "comments": 592,
+      "value": 0.02534
+     },
+     {
+      "date": "2026-03-02",
+      "mentions": 7,
+      "comments": 460,
+      "value": 0.01522
+     },
+     {
+      "date": "2026-04-01",
+      "mentions": 21,
+      "comments": 455,
+      "value": 0.04615
+     },
+     {
+      "date": "2026-05-01",
+      "mentions": 13,
+      "comments": 541,
+      "value": 0.02403
+     },
+     {
+      "date": "2026-06-01",
+      "mentions": 15,
+      "comments": 488,
+      "value": 0.03074
+     },
+     {
+      "date": "2026-07-01",
+      "mentions": 16,
+      "comments": 415,
+      "value": 0.03855
+     },
+     {
+      "date": "2026-08-03",
+      "mentions": 13,
+      "comments": 365,
+      "value": 0.03562
+     },
+     {
+      "date": "2026-09-01",
+      "mentions": 14,
+      "comments": 386,
+      "value": 0.03627
+     },
+     {
+      "date": "2026-10-01",
+      "mentions": 17,
+      "comments": 379,
+      "value": 0.04485
+     },
+     {
+      "date": "2026-11-02",
+      "mentions": 16,
+      "comments": 375,
+      "value": 0.04267
+     },
+     {
+      "date": "2026-12-01",
+      "mentions": 4,
+      "comments": 144,
+      "value": 0.02778
+     }
+    ]
+   }
+  }
+ }
+}
