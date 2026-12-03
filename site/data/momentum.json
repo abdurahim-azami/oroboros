@@ -1,42 +1,42 @@
 {
- "as_of": "2026-12-02",
- "snapshot_day": "2026-12-02",
+ "as_of": "2026-12-03",
+ "snapshot_day": "2026-12-03",
  "kind": "live",
  "formula": "m_c = clamp( geomean_f( sum(last 90 days) / (past-year total / 4) ), 0.8, 1.2 )",
  "cap": [
   0.8,
   1.2
  ],
- "computed_at": "2026-12-02T15:27:08Z",
- "fetched_at": "2026-12-02T15:27:04Z",
+ "computed_at": "2026-12-03T19:49:38Z",
+ "fetched_at": "2026-12-03T19:49:35Z",
  "jobs_note": "Jobs feed is building history (needs 90+ days of nightly snapshots); not yet in m_c.",
  "sources": {
   "arxiv": {
    "label": "arXiv API",
    "url": "https://export.arxiv.org/api/query",
-   "fetched_at": "2026-12-02T15:09:48Z",
+   "fetched_at": "2026-12-03T19:32:52Z",
    "row_count": 130,
    "unit": "papers submitted per 30-day window"
   },
   "hn": {
    "label": "HN Algolia API (Who is hiring)",
    "url": "https://hn.algolia.com/api",
-   "fetched_at": "2026-12-02T15:16:56Z",
+   "fetched_at": "2026-12-03T19:40:24Z",
    "row_count": 210,
    "unit": "share of hiring-thread comments mentioning the area"
   },
   "github": {
    "label": "GitHub REST API",
    "url": "https://docs.github.com/en/rest/metrics/statistics",
-   "fetched_at": "2026-12-02T15:21:38Z",
-   "row_count": 988,
+   "fetched_at": "2026-12-03T19:44:47Z",
+   "row_count": 1040,
    "unit": "commits per week on reference repositories"
   },
   "jobs": {
    "label": "Remotive + Arbeitnow job APIs",
    "url": "https://remotive.com/api/remote-jobs ; https://www.arbeitnow.com/api/job-board-api",
-   "fetched_at": "2026-12-02T15:27:04Z",
-   "row_count": 1516,
+   "fetched_at": "2026-12-03T19:49:35Z",
+   "row_count": 1515,
    "unit": "postings mentioning the area, per daily snapshot"
   }
  },
@@ -45,63 +45,63 @@
    "id": "doc",
    "name": "Document processing",
    "blurb": "Reading forms, scans, invoices and claims files, and pulling out the fields.",
-   "raw_ratio": 0.8913,
-   "m": 0.8913,
-   "capped": false,
+   "raw_ratio": 0.7325,
+   "m": 0.8,
+   "capped": true,
    "feeds": {
     "arxiv": {
-     "ratio": 0.8145,
-     "last90": 146,
-     "year": 717,
+     "ratio": 0.8189,
+     "last90": 147,
+     "year": 718,
      "series": [
-      50,
+      51,
+      61,
+      67,
+      80,
       63,
-      66,
-      78,
-      64,
       62,
-      56,
-      57,
-      75,
+      54,
+      60,
+      73,
       46,
-      56,
-      44
+      58,
+      43
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 0.6688,
+     "ratio": 0.3656,
      "series": [
       0.0125,
       0.01014,
-      0.0087,
+      0.00871,
       0.0,
       0.00185,
       0.01025,
       0.01687,
-      0.00822,
+      0.00826,
       0.01036,
-      0.00792,
-      0.00792,
+      0.00794,
+      0.0,
       0.0
      ],
      "last90_mentions": 3
     },
     "github": {
-     "ratio": 1.2999,
+     "ratio": 1.3129,
      "series": [
-      179,
+      148,
       162,
       118,
       305,
       226,
       302,
-      344,
-      374,
+      458,
+      260,
       389,
       356,
       526,
-      273
+      275
      ],
      "repos": [
       "docling-project/docling",
@@ -115,63 +115,63 @@
    "id": "writing",
    "name": "Writing and summarising",
    "blurb": "Drafting letters, reports and replies, and summarising long text.",
-   "raw_ratio": 1.0108,
-   "m": 1.0108,
+   "raw_ratio": 1.0513,
+   "m": 1.0513,
    "capped": false,
    "feeds": {
     "arxiv": {
-     "ratio": 1.0828,
-     "last90": 1046,
-     "year": 3864,
+     "ratio": 1.0755,
+     "last90": 1040,
+     "year": 3868,
      "series": [
       247,
-      330,
-      282,
-      264,
-      320,
-      417,
-      348,
-      288,
-      322,
-      357,
-      363,
+      338,
+      271,
+      273,
+      319,
+      422,
+      335,
+      304,
+      319,
+      342,
+      372,
       326
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 0.9774,
+     "ratio": 1.0255,
      "series": [
       0.0675,
       0.05068,
-      0.06304,
-      0.07253,
-      0.05545,
+      0.06318,
+      0.07269,
+      0.05556,
       0.07787,
       0.05783,
-      0.06575,
+      0.06612,
       0.07254,
-      0.05277,
-      0.05277,
-      0.08303
+      0.05291,
+      0.048,
+      0.10042
      ],
-     "last90_mentions": 55
+     "last90_mentions": 62
     },
     "github": {
-     "ratio": 0.9758,
+     "ratio": 1.0536,
      "series": [
-      83,
+      48,
       119,
       104,
       137,
       79,
       80,
-      60,
-      103,
+      74,
+      89,
       109,
       92,
       145,
-      45
+      63
      ],
      "repos": [
       "huggingface/text-generation-inference",
@@ -185,63 +185,63 @@
    "id": "code",
    "name": "Code generation",
    "blurb": "Writing, fixing and explaining software.",
-   "raw_ratio": 1.0908,
-   "m": 1.0908,
+   "raw_ratio": 1.0694,
+   "m": 1.0694,
    "capped": false,
    "feeds": {
     "arxiv": {
-     "ratio": 0.9763,
-     "last90": 485,
-     "year": 1987,
+     "ratio": 0.9668,
+     "last90": 480,
+     "year": 1986,
      "series": [
-      109,
-      159,
-      160,
-      157,
-      215,
-      240,
-      152,
-      159,
+      113,
+      161,
+      153,
+      162,
+      212,
+      241,
       151,
-      170,
-      195,
-      120
+      160,
+      153,
+      167,
+      201,
+      112
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 1.0454,
+     "ratio": 0.9745,
      "series": [
       0.02,
       0.05068,
-      0.04565,
-      0.04176,
-      0.02773,
+      0.04575,
+      0.04185,
+      0.02778,
       0.03689,
       0.05301,
-      0.0274,
+      0.02755,
       0.03109,
-      0.04485,
-      0.04485,
-      0.02855
+      0.04497,
+      0.02933,
+      0.03347
      ],
-     "last90_mentions": 32
+     "last90_mentions": 36
     },
     "github": {
-     "ratio": 1.2715,
+     "ratio": 1.2979,
      "series": [
-      215,
+      178,
       161,
       197,
       264,
       385,
       537,
-      314,
-      278,
+      393,
+      199,
       151,
       237,
       593,
-      336
+      354
      ],
      "repos": [
       "OpenHands/OpenHands"
@@ -254,63 +254,63 @@
    "id": "agents",
    "name": "Agents and tool use",
    "blurb": "Software that plans steps, calls tools and runs workflows on its own.",
-   "raw_ratio": 1.221,
+   "raw_ratio": 1.2283,
    "m": 1.2,
    "capped": true,
    "feeds": {
     "arxiv": {
-     "ratio": 1.4006,
-     "last90": 11705,
-     "year": 33428,
+     "ratio": 1.3997,
+     "last90": 11744,
+     "year": 33561,
      "series": [
-      1259,
-      1991,
-      2165,
-      2265,
-      2441,
-      3516,
-      2683,
-      2537,
-      2866,
-      3725,
-      4101,
-      3879
+      1301,
+      2014,
+      2104,
+      2325,
+      2429,
+      3535,
+      2628,
+      2626,
+      2855,
+      3680,
+      4191,
+      3873
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 1.0216,
+     "ratio": 1.0151,
      "series": [
       0.085,
       0.07432,
-      0.0913,
-      0.0989,
-      0.06654,
+      0.0915,
+      0.09912,
+      0.06667,
       0.10041,
       0.07952,
-      0.08767,
+      0.08815,
       0.09585,
-      0.08443,
-      0.08443,
-      0.0985
+      0.08466,
+      0.072,
+      0.10879
      ],
-     "last90_mentions": 77
+     "last90_mentions": 85
     },
     "github": {
-     "ratio": 1.2721,
+     "ratio": 1.3042,
      "series": [
-      76,
+      48,
       100,
       152,
       381,
       252,
       201,
-      187,
-      159,
+      211,
+      135,
       126,
       154,
       400,
-      208
+      223
      ],
      "repos": [
       "langchain-ai/langgraph",
@@ -325,63 +325,63 @@
    "id": "speech",
    "name": "Speech and conversation",
    "blurb": "Transcribing calls, talking to customers, voice assistants.",
-   "raw_ratio": 1.1687,
-   "m": 1.1687,
-   "capped": false,
+   "raw_ratio": 1.2321,
+   "m": 1.2,
+   "capped": true,
    "feeds": {
     "arxiv": {
-     "ratio": 1.288,
-     "last90": 492,
-     "year": 1528,
+     "ratio": 1.2794,
+     "last90": 490,
+     "year": 1532,
      "series": [
-      63,
-      128,
-      109,
-      124,
-      111,
-      116,
-      174,
-      99,
-      112,
-      209,
+      66,
+      129,
+      108,
+      123,
+      110,
+      123,
+      168,
+      100,
+      115,
+      208,
       167,
-      116
+      115
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 0.9504,
+     "ratio": 1.0884,
      "series": [
       0.0125,
       0.01182,
-      0.00652,
-      0.0044,
+      0.00654,
+      0.00441,
       0.0,
       0.00615,
       0.00964,
-      0.01644,
+      0.01653,
       0.02591,
-      0.01055,
-      0.01055,
-      0.008
+      0.01058,
+      0.016,
+      0.00837
      ],
-     "last90_mentions": 10
+     "last90_mentions": 12
     },
     "github": {
-     "ratio": 1.3041,
+     "ratio": 1.3432,
      "series": [
-      63,
+      47,
       74,
       63,
       152,
       40,
       29,
-      26,
-      73,
+      41,
+      58,
       34,
       41,
       106,
-      121
+      125
      ],
      "repos": [
       "openai/whisper",
@@ -396,69 +396,47 @@
    "id": "vision",
    "name": "Vision",
    "blurb": "Looking at photos and video: damage, defects, identity, scenes.",
-   "raw_ratio": 1.3561,
-   "m": 1.2,
-   "capped": true,
+   "raw_ratio": 1.1342,
+   "m": 1.1342,
+   "capped": false,
    "feeds": {
     "arxiv": {
-     "ratio": 1.3094,
-     "last90": 3898,
-     "year": 11908,
+     "ratio": 1.3152,
+     "last90": 3939,
+     "year": 11980,
      "series": [
-      584,
-      765,
-      846,
-      1039,
-      839,
-      1197,
-      957,
-      804,
-      979,
-      1249,
-      1154,
-      1495
+      592,
+      781,
+      829,
+      1055,
+      834,
+      1200,
+      940,
+      838,
+      972,
+      1232,
+      1170,
+      1537
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 1.1384,
+     "ratio": 0.9781,
      "series": [
       0.0175,
       0.0152,
-      0.01739,
-      0.01099,
-      0.01479,
+      0.01743,
+      0.01101,
+      0.01481,
       0.02049,
       0.01687,
-      0.00822,
+      0.00826,
       0.01554,
-      0.02111,
-      0.02111,
-      0.01228
+      0.02116,
+      0.01067,
+      0.01255
      ],
-     "last90_mentions": 14
-    },
-    "github": {
-     "ratio": 1.6732,
-     "series": [
-      133,
-      255,
-      119,
-      206,
-      145,
-      144,
-      324,
-      528,
-      321,
-      417,
-      596,
-      551
-     ],
-     "repos": [
-      "ultralytics/ultralytics",
-      "facebookresearch/sam2",
-      "roboflow/supervision"
-     ]
+     "last90_mentions": 15
     }
    },
    "no_feed": false
@@ -467,66 +445,67 @@
    "id": "translation",
    "name": "Translation",
    "blurb": "Moving text and speech between languages.",
-   "raw_ratio": 0.9347,
-   "m": 0.9347,
+   "raw_ratio": 1.0741,
+   "m": 1.0741,
    "capped": false,
    "feeds": {
     "arxiv": {
-     "ratio": 1.0586,
-     "last90": 122,
+     "ratio": 1.0325,
+     "last90": 119,
      "year": 461,
      "series": [
-      20,
-      53,
-      39,
+      22,
       55,
-      37,
-      43,
-      29,
-      25,
       38,
-      51,
+      53,
+      38,
       43,
-      28
+      27,
+      30,
+      36,
+      48,
+      44,
+      27
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 1.4294,
+     "ratio": 1.2586,
      "series": [
       0.0,
       0.00169,
-      0.00217,
-      0.00659,
+      0.00218,
+      0.00661,
       0.00185,
       0.0,
       0.0,
       0.0,
       0.00259,
       0.0,
-      0.0,
-      0.00828
+      0.00267,
+      0.00418
      ],
-     "last90_mentions": 3
+     "last90_mentions": 2
     },
     "github": {
-     "ratio": 0.5397,
+     "ratio": 0.9536,
      "series": [
-      13,
-      32,
-      32,
+      7,
+      38,
+      33,
       6,
       2,
       4,
-      7,
-      8,
+      10,
+      10,
       5,
       2,
       7,
-      8
+      27
      ],
      "repos": [
-      "LibreTranslate/LibreTranslate"
+      "LibreTranslate/LibreTranslate",
+      "argosopentech/argos-translate"
      ]
     }
    },
@@ -536,68 +515,47 @@
    "id": "data",
    "name": "Data analysis and forecasting",
    "blurb": "Spreadsheets, anomaly and fraud checks, forecasts, dashboards.",
-   "raw_ratio": 0.822,
-   "m": 0.822,
+   "raw_ratio": 0.9917,
+   "m": 0.9917,
    "capped": false,
    "feeds": {
     "arxiv": {
-     "ratio": 0.979,
-     "last90": 654,
-     "year": 2672,
+     "ratio": 0.9772,
+     "last90": 653,
+     "year": 2673,
      "series": [
-      157,
-      236,
-      212,
-      269,
-      219,
-      314,
+      156,
+      242,
+      207,
+      268,
+      229,
+      302,
       215,
-      171,
-      225,
-      228,
+      180,
       221,
-      205
+      224,
+      218,
+      211
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 1.0497,
+     "ratio": 1.0065,
      "series": [
       0.0525,
       0.05068,
-      0.04565,
-      0.06154,
-      0.05545,
+      0.04575,
+      0.06167,
+      0.05556,
       0.05533,
       0.03373,
-      0.03836,
+      0.03857,
       0.04663,
-      0.05277,
-      0.05277,
-      0.05097
+      0.05291,
+      0.05333,
+      0.04184
      ],
-     "last90_mentions": 47
-    },
-    "github": {
-     "ratio": 0.5405,
-     "series": [
-      14,
-      1,
-      2,
-      1,
-      2,
-      0,
-      10,
-      0,
-      2,
-      4,
-      1,
-      0
-     ],
-     "repos": [
-      "sinaptik-ai/pandas-ai",
-      "amazon-science/chronos-forecasting"
-     ]
+     "last90_mentions": 50
     }
    },
    "no_feed": false
@@ -606,65 +564,67 @@
    "id": "research",
    "name": "Research and reasoning",
    "blurb": "Looking things up, checking rules, weighing evidence, making a call.",
-   "raw_ratio": 1.0531,
-   "m": 1.0531,
+   "raw_ratio": 1.0219,
+   "m": 1.0219,
    "capped": false,
    "feeds": {
     "arxiv": {
-     "ratio": 0.9178,
-     "last90": 3420,
-     "year": 14906,
+     "ratio": 0.9146,
+     "last90": 3412,
+     "year": 14922,
      "series": [
-      817,
-      1558,
-      1262,
-      1286,
-      1443,
-      1729,
-      1216,
-      1009,
-      1166,
-      1259,
-      1211,
-      950
+      857,
+      1552,
+      1232,
+      1305,
+      1434,
+      1735,
+      1197,
+      1049,
+      1149,
+      1230,
+      1245,
+      937
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 1.2172,
+     "ratio": 1.0377,
      "series": [
       0.0325,
       0.02703,
-      0.03913,
-      0.03297,
-      0.02218,
+      0.03922,
+      0.03304,
+      0.02222,
       0.03279,
       0.04096,
-      0.01644,
+      0.01653,
       0.02332,
-      0.0343,
-      0.0343,
-      0.04833
+      0.03439,
+      0.01333,
+      0.04603
      ],
-     "last90_mentions": 30
+     "last90_mentions": 29
     },
     "github": {
-     "ratio": 1.0455,
+     "ratio": 1.1244,
      "series": [
-      138,
-      127,
-      157,
-      206,
-      242,
       234,
-      225,
-      300,
-      205,
-      205,
-      242,
-      202
+      360,
+      432,
+      538,
+      403,
+      445,
+      645,
+      473,
+      457,
+      469,
+      569,
+      521
      ],
      "repos": [
+      "run-llama/llama_index",
+      "deepset-ai/haystack",
       "qdrant/qdrant"
      ]
     }
@@ -675,65 +635,66 @@
    "id": "robotics",
    "name": "Robotics and physical work",
    "blurb": "Machines that move, lift, drive and repair in the real world.",
-   "raw_ratio": 1.5033,
+   "raw_ratio": 1.5052,
    "m": 1.2,
    "capped": true,
    "feeds": {
     "arxiv": {
-     "ratio": 1.584,
-     "last90": 6606,
-     "year": 16682,
+     "ratio": 1.59,
+     "last90": 6667,
+     "year": 16772,
      "series": [
-      701,
-      832,
-      1212,
-      1314,
-      940,
-      1336,
-      1439,
-      1166,
-      1136,
-      2280,
-      2104,
-      2222
+      713,
+      842,
+      1195,
+      1319,
+      943,
+      1348,
+      1418,
+      1197,
+      1130,
+      2282,
+      2131,
+      2254
      ],
-     "fetched_at": "2026-12-02T15:09:48Z"
+     "fetched_at": "2026-12-03T19:32:52Z"
     },
     "hn": {
-     "ratio": 1.2133,
+     "ratio": 1.2701,
      "series": [
       0.035,
       0.02534,
-      0.01522,
-      0.04615,
-      0.02403,
+      0.01525,
+      0.04626,
+      0.02407,
       0.03074,
       0.03855,
-      0.03562,
+      0.03581,
       0.03627,
-      0.04485,
-      0.04485,
-      0.03522
+      0.04497,
+      0.04267,
+      0.04603
      ],
-     "last90_mentions": 37
+     "last90_mentions": 44
     },
     "github": {
-     "ratio": 1.7677,
+     "ratio": 1.6886,
      "series": [
-      114,
-      143,
-      198,
-      167,
-      203,
-      161,
-      213,
+      127,
+      195,
+      267,
+      227,
+      268,
+      202,
+      317,
+      330,
       216,
-      185,
-      265,
-      695,
-      307
+      334,
+      834,
+      402
      ],
      "repos": [
+      "huggingface/lerobot",
       "google-deepmind/mujoco"
      ]
     }
