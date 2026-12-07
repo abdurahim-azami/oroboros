@@ -1,0 +1,42 @@
+{
+ "source": "jobs",
+ "fetched_at": "2026-12-07T00:35:05Z",
+ "row_count": 1514,
+ "label": "Remotive + Arbeitnow job APIs",
+ "url": "https://remotive.com/api/remote-jobs ; https://www.arbeitnow.com/api/job-board-api",
+ "unit": "postings mentioning the area, per daily snapshot",
+ "data": {
+  "boards": {
+   "remotive": {
+    "postings": 14,
+    "mentions": {
+     "doc": 1,
+     "writing": 4,
+     "code": 0,
+     "agents": 4,
+     "speech": 0,
+     "vision": 0,
+     "translation": 0,
+     "data": 4,
+     "research": 5,
+     "robotics": 0
+    }
+   },
+   "arbeitnow": {
+    "postings": 1500,
+    "mentions": {
+     "doc": 37,
+     "writing": 156,
+     "code": 60,
+     "agents": 249,
+     "speech": 5,
+     "vision": 25,
+     "translation": 19,
+     "data": 251,
+     "research": 894,
+     "robotics": 77
+    }
+   }
+  }
+ }
+}
