@@ -1,6 +1,6 @@
 {
  "source": "hn",
- "fetched_at": "2026-12-17T00:18:35Z",
+ "fetched_at": "2026-12-17T22:16:44Z",
  "row_count": 210,
  "label": "HN Algolia API (Who is hiring)",
  "url": "https://hn.algolia.com/api",
@@ -540,9 +540,9 @@
      },
      {
       "date": "2026-12-01",
-      "mentions": 20,
+      "mentions": 21,
       "comments": 397,
-      "value": 0.05038
+      "value": 0.0529
      }
     ]
    },
