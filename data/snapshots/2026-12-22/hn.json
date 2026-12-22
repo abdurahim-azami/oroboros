@@ -1,6 +1,6 @@
 {
  "source": "hn",
- "fetched_at": "2026-12-22T00:49:18Z",
+ "fetched_at": "2026-12-22T23:19:32Z",
  "row_count": 210,
  "label": "HN Algolia API (Who is hiring)",
  "url": "https://hn.algolia.com/api",
@@ -131,7 +131,7 @@
     "id": 50716606,
     "title": "Ask HN: Who is hiring? (December 2026)",
     "date": "2026-12-01",
-    "comments": 395
+    "comments": 396
    }
   ],
   "areas": {
@@ -267,8 +267,8 @@
      {
       "date": "2026-12-01",
       "mentions": 3,
-      "comments": 395,
-      "value": 0.00759
+      "comments": 396,
+      "value": 0.00758
      }
     ]
    },
@@ -404,8 +404,8 @@
      {
       "date": "2026-12-01",
       "mentions": 32,
-      "comments": 395,
-      "value": 0.08101
+      "comments": 396,
+      "value": 0.08081
      }
     ]
    },
@@ -541,8 +541,8 @@
      {
       "date": "2026-12-01",
       "mentions": 20,
-      "comments": 395,
-      "value": 0.05063
+      "comments": 396,
+      "value": 0.05051
      }
     ]
    },
@@ -678,8 +678,8 @@
      {
       "date": "2026-12-01",
       "mentions": 40,
-      "comments": 395,
-      "value": 0.10127
+      "comments": 396,
+      "value": 0.10101
      }
     ]
    },
@@ -815,8 +815,8 @@
      {
       "date": "2026-12-01",
       "mentions": 2,
-      "comments": 395,
-      "value": 0.00506
+      "comments": 396,
+      "value": 0.00505
      }
     ]
    },
@@ -951,8 +951,8 @@
      {
       "date": "2026-12-01",
       "mentions": 4,
-      "comments": 395,
-      "value": 0.01013
+      "comments": 396,
+      "value": 0.0101
      }
     ]
    },
@@ -1086,8 +1086,8 @@
      {
       "date": "2026-12-01",
       "mentions": 4,
-      "comments": 395,
-      "value": 0.01013
+      "comments": 396,
+      "value": 0.0101
      }
     ]
    },
@@ -1223,8 +1223,8 @@
      {
       "date": "2026-12-01",
       "mentions": 15,
-      "comments": 395,
-      "value": 0.03797
+      "comments": 396,
+      "value": 0.03788
      }
     ]
    },
@@ -1360,8 +1360,8 @@
      {
       "date": "2026-12-01",
       "mentions": 11,
-      "comments": 395,
-      "value": 0.02785
+      "comments": 396,
+      "value": 0.02778
      }
     ]
    },
@@ -1496,8 +1496,8 @@
      {
       "date": "2026-12-01",
       "mentions": 13,
-      "comments": 395,
-      "value": 0.03291
+      "comments": 396,
+      "value": 0.03283
      }
     ]
    }
