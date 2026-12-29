@@ -1,6 +1,6 @@
 {
  "source": "hn",
- "fetched_at": "2026-12-29T02:08:55Z",
+ "fetched_at": "2026-12-29T23:50:51Z",
  "row_count": 210,
  "label": "HN Algolia API (Who is hiring)",
  "url": "https://hn.algolia.com/api",
@@ -11,7 +11,7 @@
     "id": 43547611,
     "title": "Ask HN: Who is hiring? (April 2025)",
     "date": "2025-04-01",
-    "comments": 487
+    "comments": 486
    },
    {
     "id": 43858554,
@@ -59,13 +59,13 @@
     "id": 46108941,
     "title": "Ask HN: Who is hiring? (December 2025)",
     "date": "2025-12-01",
-    "comments": 542
+    "comments": 541
    },
    {
     "id": 46466074,
     "title": "Ask HN: Who is hiring? (January 2026)",
     "date": "2026-01-02",
-    "comments": 399
+    "comments": 398
    },
    {
     "id": 46857488,
@@ -83,7 +83,7 @@
     "id": 47601859,
     "title": "Ask HN: Who is hiring? (April 2026)",
     "date": "2026-04-01",
-    "comments": 452
+    "comments": 451
    },
    {
     "id": 47975571,
@@ -113,7 +113,7 @@
     "id": 49522897,
     "title": "Ask HN: Who is hiring? (September 2026)",
     "date": "2026-09-01",
-    "comments": 384
+    "comments": 383
    },
    {
     "id": 49922569,
@@ -147,7 +147,7 @@
      {
       "date": "2025-04-01",
       "mentions": 0,
-      "comments": 487,
+      "comments": 486,
       "value": 0.0
      },
      {
@@ -195,14 +195,14 @@
      {
       "date": "2025-12-01",
       "mentions": 5,
-      "comments": 542,
-      "value": 0.00923
+      "comments": 541,
+      "value": 0.00924
      },
      {
       "date": "2026-01-02",
       "mentions": 5,
-      "comments": 399,
-      "value": 0.01253
+      "comments": 398,
+      "value": 0.01256
      },
      {
       "date": "2026-02-02",
@@ -219,7 +219,7 @@
      {
       "date": "2026-04-01",
       "mentions": 0,
-      "comments": 452,
+      "comments": 451,
       "value": 0.0
      },
      {
@@ -249,8 +249,8 @@
      {
       "date": "2026-09-01",
       "mentions": 4,
-      "comments": 384,
-      "value": 0.01042
+      "comments": 383,
+      "value": 0.01044
      },
      {
       "date": "2026-10-01",
@@ -284,8 +284,8 @@
      {
       "date": "2025-04-01",
       "mentions": 23,
-      "comments": 487,
-      "value": 0.04723
+      "comments": 486,
+      "value": 0.04733
      },
      {
       "date": "2025-05-01",
@@ -332,14 +332,14 @@
      {
       "date": "2025-12-01",
       "mentions": 26,
-      "comments": 542,
-      "value": 0.04797
+      "comments": 541,
+      "value": 0.04806
      },
      {
       "date": "2026-01-02",
       "mentions": 27,
-      "comments": 399,
-      "value": 0.06767
+      "comments": 398,
+      "value": 0.06784
      },
      {
       "date": "2026-02-02",
@@ -356,8 +356,8 @@
      {
       "date": "2026-04-01",
       "mentions": 33,
-      "comments": 452,
-      "value": 0.07301
+      "comments": 451,
+      "value": 0.07317
      },
      {
       "date": "2026-05-01",
@@ -386,8 +386,8 @@
      {
       "date": "2026-09-01",
       "mentions": 28,
-      "comments": 384,
-      "value": 0.07292
+      "comments": 383,
+      "value": 0.07311
      },
      {
       "date": "2026-10-01",
@@ -421,8 +421,8 @@
      {
       "date": "2025-04-01",
       "mentions": 8,
-      "comments": 487,
-      "value": 0.01643
+      "comments": 486,
+      "value": 0.01646
      },
      {
       "date": "2025-05-01",
@@ -469,14 +469,14 @@
      {
       "date": "2025-12-01",
       "mentions": 12,
-      "comments": 542,
-      "value": 0.02214
+      "comments": 541,
+      "value": 0.02218
      },
      {
       "date": "2026-01-02",
       "mentions": 8,
-      "comments": 399,
-      "value": 0.02005
+      "comments": 398,
+      "value": 0.0201
      },
      {
       "date": "2026-02-02",
@@ -493,8 +493,8 @@
      {
       "date": "2026-04-01",
       "mentions": 19,
-      "comments": 452,
-      "value": 0.04204
+      "comments": 451,
+      "value": 0.04213
      },
      {
       "date": "2026-05-01",
@@ -523,8 +523,8 @@
      {
       "date": "2026-09-01",
       "mentions": 12,
-      "comments": 384,
-      "value": 0.03125
+      "comments": 383,
+      "value": 0.03133
      },
      {
       "date": "2026-10-01",
@@ -558,8 +558,8 @@
      {
       "date": "2025-04-01",
       "mentions": 16,
-      "comments": 487,
-      "value": 0.03285
+      "comments": 486,
+      "value": 0.03292
      },
      {
       "date": "2025-05-01",
@@ -606,14 +606,14 @@
      {
       "date": "2025-12-01",
       "mentions": 30,
-      "comments": 542,
-      "value": 0.05535
+      "comments": 541,
+      "value": 0.05545
      },
      {
       "date": "2026-01-02",
       "mentions": 34,
-      "comments": 399,
-      "value": 0.08521
+      "comments": 398,
+      "value": 0.08543
      },
      {
       "date": "2026-02-02",
@@ -630,8 +630,8 @@
      {
       "date": "2026-04-01",
       "mentions": 45,
-      "comments": 452,
-      "value": 0.09956
+      "comments": 451,
+      "value": 0.09978
      },
      {
       "date": "2026-05-01",
@@ -660,8 +660,8 @@
      {
       "date": "2026-09-01",
       "mentions": 37,
-      "comments": 384,
-      "value": 0.09635
+      "comments": 383,
+      "value": 0.09661
      },
      {
       "date": "2026-10-01",
@@ -695,8 +695,8 @@
      {
       "date": "2025-04-01",
       "mentions": 6,
-      "comments": 487,
-      "value": 0.01232
+      "comments": 486,
+      "value": 0.01235
      },
      {
       "date": "2025-05-01",
@@ -743,14 +743,14 @@
      {
       "date": "2025-12-01",
       "mentions": 4,
-      "comments": 542,
-      "value": 0.00738
+      "comments": 541,
+      "value": 0.00739
      },
      {
       "date": "2026-01-02",
       "mentions": 5,
-      "comments": 399,
-      "value": 0.01253
+      "comments": 398,
+      "value": 0.01256
      },
      {
       "date": "2026-02-02",
@@ -767,8 +767,8 @@
      {
       "date": "2026-04-01",
       "mentions": 2,
-      "comments": 452,
-      "value": 0.00442
+      "comments": 451,
+      "value": 0.00443
      },
      {
       "date": "2026-05-01",
@@ -797,8 +797,8 @@
      {
       "date": "2026-09-01",
       "mentions": 10,
-      "comments": 384,
-      "value": 0.02604
+      "comments": 383,
+      "value": 0.02611
      },
      {
       "date": "2026-10-01",
@@ -831,8 +831,8 @@
      {
       "date": "2025-04-01",
       "mentions": 4,
-      "comments": 487,
-      "value": 0.00821
+      "comments": 486,
+      "value": 0.00823
      },
      {
       "date": "2025-05-01",
@@ -879,14 +879,14 @@
      {
       "date": "2025-12-01",
       "mentions": 9,
-      "comments": 542,
-      "value": 0.01661
+      "comments": 541,
+      "value": 0.01664
      },
      {
       "date": "2026-01-02",
       "mentions": 7,
-      "comments": 399,
-      "value": 0.01754
+      "comments": 398,
+      "value": 0.01759
      },
      {
       "date": "2026-02-02",
@@ -903,8 +903,8 @@
      {
       "date": "2026-04-01",
       "mentions": 5,
-      "comments": 452,
-      "value": 0.01106
+      "comments": 451,
+      "value": 0.01109
      },
      {
       "date": "2026-05-01",
@@ -933,8 +933,8 @@
      {
       "date": "2026-09-01",
       "mentions": 6,
-      "comments": 384,
-      "value": 0.01562
+      "comments": 383,
+      "value": 0.01567
      },
      {
       "date": "2026-10-01",
@@ -966,7 +966,7 @@
      {
       "date": "2025-04-01",
       "mentions": 0,
-      "comments": 487,
+      "comments": 486,
       "value": 0.0
      },
      {
@@ -1014,13 +1014,13 @@
      {
       "date": "2025-12-01",
       "mentions": 0,
-      "comments": 542,
+      "comments": 541,
       "value": 0.0
      },
      {
       "date": "2026-01-02",
       "mentions": 0,
-      "comments": 399,
+      "comments": 398,
       "value": 0.0
      },
      {
@@ -1038,8 +1038,8 @@
      {
       "date": "2026-04-01",
       "mentions": 3,
-      "comments": 452,
-      "value": 0.00664
+      "comments": 451,
+      "value": 0.00665
      },
      {
       "date": "2026-05-01",
@@ -1068,8 +1068,8 @@
      {
       "date": "2026-09-01",
       "mentions": 1,
-      "comments": 384,
-      "value": 0.0026
+      "comments": 383,
+      "value": 0.00261
      },
      {
       "date": "2026-10-01",
@@ -1103,8 +1103,8 @@
      {
       "date": "2025-04-01",
       "mentions": 17,
-      "comments": 487,
-      "value": 0.03491
+      "comments": 486,
+      "value": 0.03498
      },
      {
       "date": "2025-05-01",
@@ -1151,14 +1151,14 @@
      {
       "date": "2025-12-01",
       "mentions": 24,
-      "comments": 542,
-      "value": 0.04428
+      "comments": 541,
+      "value": 0.04436
      },
      {
       "date": "2026-01-02",
       "mentions": 21,
-      "comments": 399,
-      "value": 0.05263
+      "comments": 398,
+      "value": 0.05276
      },
      {
       "date": "2026-02-02",
@@ -1175,8 +1175,8 @@
      {
       "date": "2026-04-01",
       "mentions": 28,
-      "comments": 452,
-      "value": 0.06195
+      "comments": 451,
+      "value": 0.06208
      },
      {
       "date": "2026-05-01",
@@ -1205,8 +1205,8 @@
      {
       "date": "2026-09-01",
       "mentions": 17,
-      "comments": 384,
-      "value": 0.04427
+      "comments": 383,
+      "value": 0.04439
      },
      {
       "date": "2026-10-01",
@@ -1240,8 +1240,8 @@
      {
       "date": "2025-04-01",
       "mentions": 5,
-      "comments": 487,
-      "value": 0.01027
+      "comments": 486,
+      "value": 0.01029
      },
      {
       "date": "2025-05-01",
@@ -1288,14 +1288,14 @@
      {
       "date": "2025-12-01",
       "mentions": 11,
-      "comments": 542,
-      "value": 0.0203
+      "comments": 541,
+      "value": 0.02033
      },
      {
       "date": "2026-01-02",
       "mentions": 13,
-      "comments": 399,
-      "value": 0.03258
+      "comments": 398,
+      "value": 0.03266
      },
      {
       "date": "2026-02-02",
@@ -1312,8 +1312,8 @@
      {
       "date": "2026-04-01",
       "mentions": 15,
-      "comments": 452,
-      "value": 0.03319
+      "comments": 451,
+      "value": 0.03326
      },
      {
       "date": "2026-05-01",
@@ -1342,8 +1342,8 @@
      {
       "date": "2026-09-01",
       "mentions": 9,
-      "comments": 384,
-      "value": 0.02344
+      "comments": 383,
+      "value": 0.0235
      },
      {
       "date": "2026-10-01",
@@ -1376,8 +1376,8 @@
      {
       "date": "2025-04-01",
       "mentions": 9,
-      "comments": 487,
-      "value": 0.01848
+      "comments": 486,
+      "value": 0.01852
      },
      {
       "date": "2025-05-01",
@@ -1424,14 +1424,14 @@
      {
       "date": "2025-12-01",
       "mentions": 12,
-      "comments": 542,
-      "value": 0.02214
+      "comments": 541,
+      "value": 0.02218
      },
      {
       "date": "2026-01-02",
       "mentions": 14,
-      "comments": 399,
-      "value": 0.03509
+      "comments": 398,
+      "value": 0.03518
      },
      {
       "date": "2026-02-02",
@@ -1448,8 +1448,8 @@
      {
       "date": "2026-04-01",
       "mentions": 21,
-      "comments": 452,
-      "value": 0.04646
+      "comments": 451,
+      "value": 0.04656
      },
      {
       "date": "2026-05-01",
@@ -1478,8 +1478,8 @@
      {
       "date": "2026-09-01",
       "mentions": 14,
-      "comments": 384,
-      "value": 0.03646
+      "comments": 383,
+      "value": 0.03655
      },
      {
       "date": "2026-10-01",
